@@ -150,7 +150,7 @@ nav{
 
 footer{
     background-color: #121212;
-    height: 15vh;
+    height: 10rem;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -316,4 +316,77 @@ footer{
 
 .reservation-btn:hover{
     background-color: #D39b5e;
+}
+
+/* Menu-page */
+
+.menu-main{
+    height: 40rem;
+    width: 75rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin:3rem 0rem;
+    grid-gap: 2rem;
+}
+
+.menu-description{
+    display: flex;
+    flex-direction: column;
+}
+
+.description-header{
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 1rem 0rem;
+}
+
+.item-container{
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(10,1fr);
+}
+
+.item-name{
+    font-size: 1.5rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+}
+
+.item-price{
+    font-size: 1.5rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+.menu-image-container{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.food-image-up-container{
+    height: 50%;
+}
+
+.food-image-up{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    filter: brightness(90%);
+}
+
+.food-image-down-container{
+    flex: 1;
+    display: flex;
+    gap: 1rem;
+}
+
+.food-image-down{
+    width: 50%;
+    object-fit: cover;
+    filter: brightness(90%);
 }
