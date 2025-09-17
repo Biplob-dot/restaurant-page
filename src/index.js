@@ -1,5 +1,5 @@
 import "./styles.css";
-import "./home.js";
+// import "./home.js";
 
 console.log("It is running");
 
