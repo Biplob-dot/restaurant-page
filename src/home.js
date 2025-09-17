@@ -102,17 +102,19 @@ const buildOurStory = () => {
     ourStoryContent.appendChild(storyPara3);
 }
 
+
 buildAboutUs();
 buildOurStory();
 
-// const homeBtn = document.querySelector("#home-btn");
+const homeBtn = document.querySelector("#home-btn");
 
-// homeBtn.addEventListener("click", () => {
-//     let headerText = document.querySelector(".header-text");
-//     headerText.textContent = "Home";
-//     buildAboutUs();
-//     buildOurStory();
-// })
+homeBtn.addEventListener("click", () => {
+    let headerText = document.querySelector(".header-text");
+    headerText.textContent = "Home";
+    content.innerHTML = "";
+    buildAboutUs();
+    buildOurStory();
+})
 
 
 
